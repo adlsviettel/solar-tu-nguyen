@@ -672,13 +672,13 @@
       <button class="close-btn" onclick="closeSettings()">✕</button>
     </div>
     <div class="quick-ips">
-      <button class="chip-btn" onclick="document.getElementById('inpIp').value='27.77.98.111'">🌐 Mạng Ngoài (27.77.98.111)</button>
+      <button class="chip-btn" onclick="document.getElementById('inpIp').value='27.75.168.166'">🌐 Mạng Ngoài (27.75.168.166)</button>
       <button class="chip-btn" onclick="document.getElementById('inpIp').value='192.168.1.75'">🏠 WiFi Nhà (192.168.1.75)</button>
     </div>
     <div class="form-row">
       <div class="inp-grp">
         <label>IP Biến Tần (Tự động dự phòng WAN/LAN)</label>
-        <input type="text" id="inpIp" value="27.77.98.111">
+        <input type="text" id="inpIp" value="27.75.168.166">
       </div>
       <div class="inp-grp">
         <label>Mã SN Logger WiFi</label>
@@ -1423,7 +1423,7 @@
     try {
       const r = await fetch(apiBase + '/api/config', { mode: 'cors' });
       const c = await r.json();
-      document.getElementById('inpIp').value = c.host || '27.77.98.111';
+      document.getElementById('inpIp').value = c.host || '27.75.168.166';
       document.getElementById('inpSn').value = c.logger_sn || 3555314224;
       document.getElementById('inpMode').value = c.demo_mode ? 'demo' : 'real';
     } catch (e) {}
