@@ -26,7 +26,7 @@ def vn_now() -> datetime.datetime:
 
 os.makedirs(HISTORY_DIR, exist_ok=True)
 
-DEFAULT_WAN_IP = "27.77.98.111"
+DEFAULT_WAN_IP = "27.75.168.166"
 DEFAULT_LAN_IP = "192.168.1.75"
 DEFAULT_SN = 3555314224
 
